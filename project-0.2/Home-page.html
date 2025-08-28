@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home-page</title>
+    <link rel="stylesheet" href="home.css">
+         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+    <!-- hero section -->
+     <section class="hero-section">
+        <div class="page-width">
+            <div class="main-container">
+            <div class="container">
+            <div class="review">
+                <div class="num">4.9</div>
+                <!-- <div class="line"></div> -->
+                <div class="img-text">
+                    <img class="review-img" src="images/black-star.svg" alt="">
+                    <div class="review-text">2235+ Reviews</div>
+                </div>
+            </div>
+            <div class="title">meet glogetters</div>
+            <div class="description">We believe that taking care of your health should be simple, effective, and delicious</div>
+            <div class="list-main">
+            <div class="list">
+                <img class="list-img" src="images/list-img.svg" alt="">
+                <div class="list-text">Real results from real ingredients</div>
+            </div>
+            <!-- 2 -->
+             <div class="list">
+                <img class="list-img" src="images/list-img.svg" alt="">
+                <div class="list-text">Real results from real ingredients</div>
+            </div>
+            <!-- 3 -->
+             <div class="list">
+                <img class="list-img" src="images/list-img.svg" alt="">
+                <div class="list-text">Real results from real ingredients</div>
+            </div>
+            </div>
+            <a href="" class="btn">Shop Now</a>
+        </div>
+    </div>
+</div>
+<img class="mob-img" src="images/bg-mob-h.svg" alt="">
+     </section>
+
+     <!-- marquee -->
+
+     <section class="marquee">
+    <div class="marquee-content" id="marqueeContent">
+      <div class="marquee-item">
+        <img class="marquee-img" src="images/Frame.svg" alt="GMP Certified">
+        <div class="marquee-text">GMP CERTIFIED</div> 
+    </div>
+
+    <div class="marquee-item">
+        <img class="marquee-img" src="images/Frame.svg" alt="GMP Certified">
+        <div class="marquee-text">GMP CERTIFIED</div> 
+    </div>
+    <div class="marquee-item">
+        <img class="marquee-img" src="images/Frame.svg" alt="GMP Certified">
+        <div class="marquee-text">GMP CERTIFIED</div> 
+    </div>
+    <div class="marquee-item">
+        <img class="marquee-img" src="images/Frame.svg" alt="GMP Certified">
+        <div class="marquee-text">GMP CERTIFIED</div> 
+    </div>
+    <div class="marquee-item">
+        <img class="marquee-img" src="images/Frame.svg" alt="GMP Certified">
+        <div class="marquee-text">GMP CERTIFIED</div> 
+    </div>
+
+    </div>
+  </section>
+
+  <script>
+    const marqueeContent = document.getElementById('marqueeContent');
+    const items = marqueeContent.innerHTML; // Original items ko save karo
+    marqueeContent.innerHTML += items; // Duplicate karo infinite ke liye
+    marqueeContent.innerHTML += items; // Extra duplicate for smooth loop
+
+    let position = 0;
+    const speed = 1;
+
+    function animateMarquee() {
+      position -= speed;
+      if (position <= -marqueeContent.offsetWidth / 2) {
+        position = 0;
+      }
+      marqueeContent.style.transform = `translateX(${position}px)`;
+      requestAnimationFrame(animateMarquee);
+    }
+
+    animateMarquee();
+  </script>
+
+
+
+ 
+<!-- glo gonna section --> 
+
+ <section class="gonna">
+  <div class="page-width">
+    <div class="title">you're gonna love these</div>
+    
+<div class="swiper-main">
+    <div class="swiper-arrow">
+      <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+  </div>
+ <div class="swiper myyySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="main-bot-bg">
+    <div class="botle-main-img">
+      <img class="botle-b" src="images/Beauty Gummy 1 bottle.svg" alt="">
+    </div>
+    <div class="botle-bg-card">
+      <div class="heading">Glo Getters 
+Mushroom Gummies</div>
+      <div class="description"> raspberry flavored gummies</div>
+      <div class="tabb"><a class="link" href="">Add to Bag </a></div>
+    </div>
+    </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="main-bot-bg">
+    <div class="botle-main-img">
+      <img class="botle-b" src="images/Beauty Gummy 1 bottle.svg" alt="">
+    </div>
+    <div class="botle-bg-card">
+      <div class="heading">Glo Getters 
+Mushroom Gummies</div>
+      <div class="description"> raspberry flavored gummies</div>
+      <div class="tabb"><a class="link" href="">Add to Bag </a></div>
+    </div>
+    </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="main-bot-bg">
+    <div class="botle-main-img">
+      <img class="botle-b" src="images/Beauty Gummy 1 bottle.svg" alt="">
+    </div>
+    <div class="botle-bg-card">
+      <div class="heading">Glo Getters 
+Mushroom Gummies</div>
+      <div class="description"> raspberry flavored gummies</div>
+      <div class="tabb"><a class="link" href="">Add to Bag </a></div>
+    </div>
+    </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="main-bot-bg">
+    <div class="botle-main-img">
+      <img class="botle-b" src="images/Beauty Gummy 1 bottle.svg" alt="">
+    </div>
+    <div class="botle-bg-card">
+      <div class="heading">Glo Getters 
+Mushroom Gummies</div>
+      <div class="description"> raspberry flavored gummies</div>
+      <div class="tabb"><a class="link" href="">Add to Bag </a></div>
+    </div>
+    </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="main-bot-bg">
+    <div class="botle-main-img">
+      <img class="botle-b" src="images/peach-b.svg" alt="">
+    </div>
+    <div class="botle-bg-card">
+      <div class="heading">Glo Getters 
+Mushroom Gummies</div>
+      <div class="description"> raspberry flavored gummies</div>
+      <div class="tabb"><a class="link" href="">Add to Bag </a></div>
+    </div>
+    </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="main-bot-bg">
+    <div class="botle-main-img">
+      <img class="botle-b" src="images/peach-b.svg" alt="">
+    </div>
+    <div class="botle-bg-card">
+      <div class="heading">Glo Getters 
+Mushroom Gummies</div>
+      <div class="description"> raspberry flavored gummies</div>
+      <div class="tabb"><a class="link" href="">Add to Bag </a></div>
+    </div>
+    </div>
+      </div>
+
+      
+
+    
+  </div>
+  <div class="swiper-pagination active"></div>
+
+</div>
+</div>
+</div>
+  </section>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+<script>
+  var swiper = new Swiper(".myyySwiper", {
+    loop: true,
+    speed: 1000,
+    slidesPerView: 5,
+    spaceBetween: 30,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+      1024: {
+        slidesPerView: 4,
+        spaceBetween: 40,
+      },
+      768: {
+        slidesPerView: 1,
+        spaceBetween: 30,
+      },
+      0: {
+        slidesPerView: 1,
+        spaceBetween: 30
+      }
+    }
+  });
+</script>
+
+<!-- cards-section -->
+
+  <section class="cards-section">
+    <div class="page-width">
+    <div class="title">glo up goals backed by real results</div>
+    <div class="subtitle">gummies that go beyond the hype.</div>
+    <div class="cards">
+      <div class="card">
+        <img  class="card-img" src="images/card-img.svg" alt="Powerful Natural Ingredients">
+        <div class="text-img">
+        <div  class="card-title">Powerful Natural Ingredients </div>
+            <img class="check" src="images/Background+Border.svg" alt="" >
+       </div>
+      </div>
+      <!-- 2 -->
+       <div class="card">
+        <img  class="card-img" src="images/card-img.svg" alt="Powerful Natural Ingredients">
+        <div class="text-img">
+        <div  class="card-title">Powerful Natural Ingredients </div>
+            <img class="check" src="images/Background+Border.svg" alt="" >
+       </div>
+      </div>
+      <!-- 3 -->
+       <div class="card">
+        <img  class="card-img" src="images/card-img.svg" alt="Powerful Natural Ingredients">
+        <div class="text-img">
+        <div  class="card-title">Powerful Natural Ingredients </div>
+            <img class="check" src="images/Background+Border.svg" alt="" >
+       </div>
+      </div>
+      <!-- 4 -->
+       <div class="card">
+        <img  class="card-img" src="images/card-img.svg" alt="Powerful Natural Ingredients">
+        <div class="text-img">
+        <div  class="card-title">Powerful Natural Ingredients </div>
+            <img class="check" src="images/Background+Border.svg" alt="" >
+       </div>
+      </div>
+      <!-- 5 -->
+       <div class="card">
+        <img  class="card-img" src="images/card-img.svg" alt="Powerful Natural Ingredients">
+        <div class="text-img">
+        <div  class="card-title">Powerful Natural Ingredients </div>
+            <img class="check" src="images/Background+Border.svg" alt="" >
+       </div>
+      </div>
+      
+    </div>
+    </div>
+  </section>
+
+  <!-- glo getter section --> 
+
+<section class="getter">
+  <div class="page-width">
+    
+    <div class="heading">what glogetters are saying</div>
+    
+
+ 
+<div class="swiper myySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="bg-img">
+
+
+            <img class="s-img" src="images/start.svg" alt="">
+            <div class="bg-heading">Amazing</div>
+            <div class="description">My skin has never looked better! After just a few weeks of using these gummies, I’ve noticed smoother, more hydrated skin with a natural glow. Highly recommend!</div>
+           
+            <div class="main-display">
+              <div class="head-one">Michelle C.</div>
+              <div class="display-image">
+                <img  class="d-img" src="images/black-tick.svg" alt="">
+              </div>
+              <div class="head-two">Verified Buyer</div>
+            </div>
+          </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="img-main">
+
+
+            <img class="img-one" src="images/botle.svg" alt="">
+           
+          </div>
+      </div>
+       <div class="swiper-slide">
+        <div class="bg-img">
+
+
+            <img class="s-img" src="images/start.svg" alt="">
+            <div class="bg-heading">Amazing</div>
+            <div class="description">My skin has never looked better! After just a few weeks of using these gummies, I’ve noticed smoother, more hydrated skin with a natural glow. Highly recommend!</div>
+           
+            <div class="main-display">
+              <div class="head-one">Michelle C.</div>
+              <div class="display-image">
+                <img  class="d-img" src="images/black-tick.svg" alt="">
+              </div>
+              <div class="head-two">Verified Buyer</div>
+            </div>
+          </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="img-main">
+
+
+            <img class="img-one" src="images/botle.svg" alt="">
+           
+          </div>
+      </div>
+       <div class="swiper-slide">
+        <div class="bg-img">
+
+
+            <img class="s-img" src="images/start.svg" alt="">
+            <div class="bg-heading">Amazing</div>
+            <div class="description">My skin has never looked better! After just a few weeks of using these gummies, I’ve noticed smoother, more hydrated skin with a natural glow. Highly recommend!</div>
+           
+            <div class="main-display">
+              <div class="head-one">Michelle C.</div>
+              <div class="display-image">
+                <img  class="d-img" src="images/black-tick.svg" alt="">
+              </div>
+              <div class="head-two">Verified Buyer</div>
+            </div>
+          </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="img-main">
+
+
+            <img class="img-one" src="images/botle.svg" alt="">
+           
+          </div>
+      </div>
+       <div class="swiper-slide">
+        <div class="bg-img">
+
+
+            <img class="s-img" src="images/start.svg" alt="">
+            <div class="bg-heading">Amazing</div>
+            <div class="description">My skin has never looked better! After just a few weeks of using these gummies, I’ve noticed smoother, more hydrated skin with a natural glow. Highly recommend!</div>
+           
+            <div class="main-display">
+              <div class="head-one">Michelle C.</div>
+              <div class="display-image">
+                <img  class="d-img" src="images/black-tick.svg" alt="">
+              </div>
+              <div class="head-two">Verified Buyer</div>
+            </div>
+          </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="img-main">
+
+
+            <img class="img-one" src="images/botle.svg" alt="">
+           
+          </div>
+      </div>
+      
+      
+      
+      
+
+
+    
+  </div>
+  <div class="swiper-pagination"></div>
+  </div>
+  </section>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+  var swiper = new Swiper(".myySwiper", {
+    loop: true,
+    speed:1000,
+    spaceBetween: 30,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    breakpoints: {
+      // When the window width is 1024px or greater
+      1024: {
+        slidesPerView: 4,
+        spaceBetween: 30,
+        centeredSlides: true, 
+      },
+      // When the window width is 768px or greater
+      768: {
+        slidesPerView: 2.5,
+        spaceBetween: 30
+      },
+      // When the window width is less than 768px
+      0: {
+        slidesPerView: 1.4,
+        spaceBetween: 30,
+        centeredSlides: false, 
+      }
+    }
+  });
+</script>
+
+
+<section class="journey">
+    <div class="page-width">
+        <div class="container">
+            <div class="left">
+                <div class="title">start your glo-up journey today</div>
+                <div class="description">whether you're chasing flawless skin, better focus, 
+a stronger immune system, or just trying to keep your kiddos
+thriving — our gummies make it easy (and tasty).</div>
+<a href="" class="btn">Shop Now</a>
+            </div>
+            <!-- right -->
+             <div class="right">
+                <img class="right-img" src="images/j-right-img.svg" alt="">
+             </div>
+        </div>
+    </div>
+</section>
+
+
+</body>
+</html>

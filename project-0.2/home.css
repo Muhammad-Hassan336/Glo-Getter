@@ -1,0 +1,861 @@
+@font-face {
+  font-family: "The Seasons";
+  src: url("fonts/TheSeasonsBold.woff2") format("woff2"),
+    url("fonts/TheSeasonsBold.woff") format("woff");
+  font-weight: 700;
+  /* font-style: normal; */
+}
+@font-face {
+  font-family: "Suisse Int";
+  src: url("fonts/SuisseIntl-Light.woff2") format("woff2"),
+    url("fonts/SuisseIntl-Light.woff") format("woff");
+  font-weight: 300;
+}
+@font-face {
+  font-family: "Suisse Int";
+  src: url("fonts/SuisseIntl-Regular.woff2") format("woff2"),
+    url("fonts/SuisseIntl-Regular.woff") format("woff");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Suisse Int";
+  src: url("fonts/SuisseIntl-Medium.woff2") format("woff2"),
+    url("fonts/SuisseIntl-Medium.woff") format("woff");
+  font-weight: 500;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* background: linear-gradient(180deg, #E5F1FF 10%, #F4EDE4 16%); */
+}
+
+.hero-section {
+  width: 100%;
+  height: 100vh;
+  background-image: url(images/bg-img-home.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.hero-section .page-width {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 62px;
+}
+.hero-section .review {
+  display: flex;
+  gap: 16px;
+}
+.hero-section .num {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 38px;
+  /* leading-trim: NONE; */
+  line-height: 50px;
+  letter-spacing: -1px;
+  color: #000000;
+  vertical-align: middle;
+  border-right: 1px solid #000000;
+  padding-right: 16px;
+}
+.hero-section .main-container {
+  display: flex;
+  /* justify-content: center; */
+  height: 100vh;
+  align-items: center;
+}
+.hero-section .container {
+  max-width: 400px;
+}
+.hero-section .img-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.hero-section .review-img {
+  width: 100px;
+  height: 16px;
+}
+.hero-section .review-text {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 18px;
+  /* leading-trim: NONE; */
+  line-height: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: lowercase;
+  color: #000;
+}
+/* .hero-section .line {
+    border: 1px solid #000000;
+} */
+.hero-section .title {
+  font-family: "The Seasons", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 52px;
+  /* leading-trim: NONE; */
+  line-height: 62px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #000000;
+  padding-top: 10px;
+}
+.hero-section .description {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  /* leading-trim: NONE; */
+  line-height: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: lowercase;
+  color: #000000;
+  padding: 16px 0;
+}
+.hero-section .list-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.hero-section .list {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.hero-section .list-text {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  /* leading-trim: NONE; */
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-transform: lowercase;
+  color: #000000;
+}
+.hero-section .list-img {
+  width: 19px;
+  height: 19px;
+}
+.hero-section .btn {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  /* leading-trim: NONE; */
+  line-height: 25.32px;
+  letter-spacing: 0px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: capitalize;
+  color: #000;
+  text-decoration: none;
+  border-radius: 50px;
+  background: #fffd85;
+  border: 2.81px solid #000000;
+  padding: 14px 40px;
+  display: table;
+  margin-top: 34px;
+}
+.hero-section .mob-img {
+  display: none;
+}
+@media (max-width: 768px) {
+  .hero-section {
+    background-image: url("images/new-mob.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 708px;
+  }
+  .hero-section .page-width {
+    padding: 0 16px;
+  }
+  .hero-section .main-container {
+    display: flex;
+    /* justify-content: center; */
+    height: 70vh;
+    align-items: center;
+  }
+  .hero-section .img-text {
+    gap: 2px;
+  }
+  .hero-section .mob-img {
+    display: none;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+  }
+  .hero-section .review {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .hero-section .num {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24.08px;
+    line-height: 31.68px;
+  }
+  /* .hero-section .line{
+    border: 1px solid #000000;
+    height: 22px;
+} */
+  .hero-section .review-img {
+    width: 63px;
+    height: 10px;
+  }
+  .hero-section .review-text {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 14px;
+  }
+  .hero-section .title {
+    font-size: 36px;
+    line-height: 40px;
+    padding-top: 4px;
+  }
+  .hero-section .description {
+    font-size: 14px;
+    line-height: 20px;
+    padding: 14px 0;
+  }
+  .hero-section .list {
+    display: flex;
+    gap: 8px;
+  }
+  .hero-section .list-text {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .hero-section .list-img {
+    width: 12px;
+    height: 12px;
+  }
+  .hero-section .btn {
+    font-size: 20px;
+    margin-top: 24px;
+    padding: 10px 31px;
+  }
+}
+
+/* marquee */
+
+.marquee {
+  /* white-space: nowrap; */
+  overflow: hidden;
+  /* position: relative; */
+  width: 100%;
+  /* height: 100px; */
+  background: #000;
+}
+.marquee-content {
+  display: flex;
+  gap: 160px;
+}
+.marquee-item {
+  max-width: 92px;
+  padding: 20px 0;
+  /* align-items: center; */
+  text-align: center;
+}
+.marquee .marquee-text {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  /* leading-trim: NONE; */
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: #fff;
+}
+.marquee .marquee-img {
+  width: 50px;
+  height: 50px;
+}
+
+@media (max-width: 768px) {
+  .marquee .marquee-img {
+    width: 37px;
+    height: 37px;
+  }
+  .marquee .marquee-text {
+    font-size: 12px;
+    line-height: 100%;
+  }
+  .marquee .marquee-item {
+    padding: 17px 0;
+  }
+  .marquee-content {
+    gap: 32px;
+  }
+}
+
+/* <!-- glo gonna section -->  */
+
+.gonna {
+  /* margin-top: 90px; */
+  padding: 150px 0 60px;
+  background: #f4ede4;
+}
+.gonna .page-width {
+  padding: 0 60px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+.gonna .title {
+  font-family: "The Seasons", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 52px;
+  padding-bottom: 70px;
+  /* leading-trim: NONE; */
+  line-height: 62px;
+  letter-spacing: 5%;
+  color: #000000;
+  /* text-align: center; */
+  text-transform: capitalize;
+}
+.getter .botle-bg-card {
+  /* background-image: url("images/peach-bg.svg"); */
+  background-color: black;
+}
+.gonna .heading {
+  font-family: "The Seasons", sans-serif;
+  font-weight: 700;
+  font-style: Regular;
+  width: 244px;
+  margin: 0 auto;
+  font-size: 24px;
+  /* leading-trim: NONE; */
+  line-height: 25.25px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #14141e;
+}
+.gonna .main-card {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  gap: 40px;
+}
+.gonna .myyySwiper {
+  padding-top: 85px;
+}
+.gonna .botle-b {
+  margin-top: -92px;
+}
+.gonna .main-bot-bg {
+  height: 100%;
+  padding-bottom: 20px;
+  border-radius: 20px;
+  object-fit: cover;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(images/peach-bg.svg);
+}
+.gonna .botle-main-img {
+  text-align: center;
+}
+.gonna .description {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  /* leading-trim: NONE; */
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: #000000;
+  max-width: 400px;
+  text-align: center;
+  padding: 10px 0 14px;
+}
+.gonna .link {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  /* leading-trim: NONE; */
+  line-height: 25.32px;
+  letter-spacing: 0px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: capitalize;
+  color: #000000;
+
+  text-decoration: none;
+  /* margin: 0 auto; */
+}
+.gonna .tabb {
+  box-shadow: 0px 0px 0px 2.28px #000000 inset;
+  border-radius: 40px;
+  /* margin: 0 auto; */
+  text-align: center;
+  padding: 12px 0;
+  /* background: #fffd85; */
+}
+.gonna .botle-bg-card {
+  padding: 35px 10px 0;
+}
+.gonna .swiper-button-next {
+  display: none;
+}
+.gonna .swiper-button-prev {
+  display: none;
+}
+.gonna .swiper-pagination {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .gonna .page-width {
+    padding: 0 45px;
+  }
+  .gonna {
+    padding: 40px 0;
+  }
+  .gonna .swiper-wrapper {
+    margin-bottom: 40px !important;
+  }
+  .gonna .title {
+    text-align: center;
+    font-size: 34px;
+    line-height: 40px;
+    letter-spacing: 5%;
+    max-width: 268px;
+    padding-bottom: 24px;
+    margin: 0 auto;
+  }
+  .gonna .swiper-button-next {
+    display: block !important;
+  }
+  /* .myyySwiper{
+    position: relative;
+} */
+  .gonna .swiper-main {
+    position: relative;
+  }
+  .gonna .swiper-button-prev:after {
+    color: #000000 !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+  }
+  .gonna .swiper-button-next:after {
+    color: #000000 !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+  }
+  .gonna .swiper-button-prev {
+    display: block !important;
+  }
+  .gonna .swiper-pagination {
+    display: block !important;
+  }
+  .gonna .swiper-arrow {
+    position: absolute;
+    top: 50%;
+    left: 53%;
+    width: 131%;
+    transform: translateX(-50%);
+    z-index: 30;
+  }
+  .gonna .swiper-pagination-bullet {
+    background: #fff!important;
+  }
+  .gonna .swiper-pagination-bullet-active {
+    border: 2.4px solid #000000 !important;
+    /* border: none !important; */
+    background: #fff!important;
+    width: 12px !important;
+    height: 12px !important;
+  }
+}
+
+/* .cards-section */
+
+.cards-section {
+  text-align: center;
+  padding: 90px 0;
+  background: #f4ede4
+}
+.cards-section .page-width {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 62px;
+}
+.cards-section .title {
+  font-family: "The Seasons", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 52px;
+  /* leading-trim: NONE; */
+  line-height: 62px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+  color: #000;
+}
+.cards-section .subtitle {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  /* leading-trim: NONE; */
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: #000000;
+  padding: 12px 0 34px;
+}
+.cards-section .cards {
+  display: flex;
+  /* justify-content: center; */
+  gap: 20px;
+  /* flex-wrap: wrap; */
+}
+.cards-section .card {
+  border: 1px solid #0000003d;
+  background: #fff;
+  border-radius: 20px;
+  /* max-width: 247px; */
+  /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
+  text-align: center;
+}
+
+.cards-section .check {
+  width: 30px;
+  height: 30px;
+}
+.cards-section .text-img {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding: 15px 10px;
+}
+.cards-section .card-title {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  /* leading-trim: NONE; */
+  line-height: 20.05px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-align: start;
+  color: #000;
+}
+.cards-section .card-img {
+  width: 100%;
+  display: block;
+}
+
+@media (max-width:768px) {
+    .cards-section {
+        padding: 40px 0;
+    }
+    .cards-section .page-width{
+        padding: 0 16px;
+    }
+    .cards-section .title{
+        font-size: 36px;
+        line-height: 100%;
+    }
+    .cards-section .subtitle{
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .cards-section .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.cards-section .card{
+    border-radius: 60px;
+    border: 1px solid #000000
+}
+.cards-section .card-img{
+    display: none;
+}
+.cards-section .text-img {
+    flex-direction: row-reverse;
+    display: flex;
+    gap: 12px;
+            justify-content: start;
+            padding: 15px 14px;
+}
+}
+
+
+/* <!-- glo getter section --> */
+
+.getter {
+  /* padding: 30px 0; */
+  background: #f4ede4;
+}
+.getter .page-width {
+  padding: 0;
+  /* max-width: 1440px;
+  margin: 0 auto; */
+}
+.getter .heading {
+  font-family: "The Seasons", sans-serif;
+  font-weight: 700;
+  font-style: Regular;
+  font-size: 52px;
+  /* leading-trim: NONE; */
+  padding-bottom: 30px;
+  line-height: 62px;
+  letter-spacing: 5%;
+  text-align: center;
+  text-transform: capitalize;
+  counter-reset: #000000;
+}
+/* .getter.img-one{
+    width: 100%;
+} */
+.getter .img-one {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+  height: 310px;
+}
+.getter .bg-img {
+  background-image: url(images/botle-Background.svg);
+  /* width: 310px; */
+  padding: 42px 0 37px;
+  /* height: 302px; */
+  border-radius: 30px;
+  background-size: cover;
+  background-position: center;
+}
+.getter .s-img {
+  display: flex;
+  margin: 0 auto;
+  padding: 0 0 3px;
+}
+.getter .bg-heading {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  /* leading-trim: NONE; */
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #14141e;
+  vertical-align: middle;
+}
+
+.getter .description {
+  padding: 19px 20px 29px;
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 14px;
+  /* leading-trim: NONE; */
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #4f4f61;
+  vertical-align: middle;
+}
+
+.getter .main-display {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  align-items: center;
+  max-width: 230px;
+  margin: 0 auto;
+  border: 0.5px solid #000000;
+  padding: 8px 0 9px;
+  background: #ffffff;
+  border-radius: 50px;
+}
+
+.getter .head-one {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 12.9px;
+  /* leading-trim: NONE; */
+  line-height: 19.5px;
+  letter-spacing: 0%;
+  color: #4f4f61;
+  text-align: center;
+  vertical-align: middle;
+}
+.getter .head-two {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 13px;
+  /* leading-trim: NONE; */
+  line-height: 19.5px;
+  letter-spacing: 0%;
+  color: #4f4f61;
+  text-align: center;
+  vertical-align: middle;
+}
+.getter .swiper-pagination {
+  position: unset !important;
+  text-align: center;
+  transition: 0.3s opacity;
+  transform: translate3d(0, 0, 0);
+  z-index: 10;
+  background: #ffffff;
+  border-radius: 70px;
+  width: 150px !important;
+  padding: 5px;
+  margin: 30px auto 0;
+}
+
+.getter .swiper-pagination-bullet {
+  background: black !important;
+  /* border-radius: 70px; */
+}
+
+@media (max-width: 768px) {
+  .getter {
+    padding: 10px 0;
+  }
+  /* .getter .page-width {
+    padding: 0 0 0 16px;
+  } */
+  
+      .getter .heading {
+        font-family: "The Seasons", sans-serif;
+        font-weight: 700;
+        font-style: Regular;
+        margin: 0 auto;
+        font-size: 36px;
+        max-width: 358px;
+        padding-bottom: 30px;
+        line-height: 100%;
+        letter-spacing: 5%;
+        text-align: center;
+        text-transform: capitalize;
+        counter-reset: #000000;
+    }
+}
+
+.journey{
+padding: 90px 0;    
+ background: #f4ede4;
+}
+.journey .page-width{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding:  0 62px;
+}
+.journey .container{
+    align-items: center;
+    padding: 20px 24px;
+    display: flex;
+    gap: 170px;
+    border: 1px solid #00000057;
+    border-radius: 30px;
+    backdrop-filter: blur(60px);
+
+}
+.journey .left {
+    width: 50%;
+}
+.journey .right {
+    width: 50%;
+}
+.journey .title {
+    font-family: 'The Seasons',sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 52px;
+    /* leading-trim: NONE; */
+    line-height: 62px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: lowercase;
+    color: #000000;
+}
+.journey .description {
+    font-family: 'Suisse Int',sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    /* leading-trim: NONE; */
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #333232;
+    vertical-align: middle;
+    padding: 20px 0;
+}
+.journey .btn {
+  font-family: "Suisse Int", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  /* leading-trim: NONE; */
+  line-height: 25.32px;
+  letter-spacing: 0px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: capitalize;
+  color: #000;
+  text-decoration: none;
+  border-radius: 50px;
+  background: #fffd85;
+  border: 2.81px solid #000000;
+  padding: 14px 40px;
+  display: table;
+  /* margin-top: 34px; */
+}
+.journey .right-img{
+    width: 100%;
+}
+@media (max-width: 768px) {
+  .journey {
+    padding: 40px 0;
+  }
+  .journey .page-width{
+    padding: 0 16px;
+  }
+  .journey .container{
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 42px;
+    padding: 20px 16px;
+  }
+  .journey .left {
+    width: 100%;
+}
+.journey .title{
+    font-size: 30px;
+    line-height: 40px;
+}
+.journey .description{
+    font-size: 14px;
+    line-height: 20px;
+    padding: 10px 0 25px;
+}
+.journey .btn {
+        font-size: 20px;
+        /* margin-top: 24px; */
+        padding: 10px 31px;
+    }
+.journey .right {
+    width: 100%;
+}
+}

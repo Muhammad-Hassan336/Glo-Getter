@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar Example</title>
+  <link rel="stylesheet" href="g.css">
+</head>
+<body>
+
+ <section class="header">
+  <div class="navbar">
+    <div class="page-width">
+      <div class="navbar-sec">
+        <div class="logo">
+          <img class="logo-img" src="images/logo.svg" alt="Logo" />
+        </div>
+        <div class="nav-links">
+          <div class="dropdown">
+            <a href="#" class="a-link">Expertise</a>
+            <div class="dropdown-menu">
+              <a class="a-link" href="#">AI Solutions</a>
+              <a class="a-link" href="#">Cloud Services</a>
+              <a class="a-link" href="#">Data Management</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <a href="#" class="a-link">Industries</a>
+            <div class="dropdown-menu">
+              <a class="a-link" href="#">Finance</a>
+              <a class="a-link" href="#">Healthcare</a>
+              <a class="a-link" href="#">Retail</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <a href="#" class="a-link">Technologies</a>
+            <div class="dropdown-menu">
+              <a class="a-link" href="#">AI</a>
+              <a class="a-link" href="#">Big Data</a>
+              <a class="a-link" href="#">Cloud</a>
+            </div>
+          </div>
+          <a class="a-link" href="#portfolio">Case Studies</a>
+          <a class="a-link" href="#contact">Insights</a>
+          <a class="a-link" href="#contact">About Us</a>
+        </div>
+        <div class="nav-button">
+          <a class="a-button" href="#">Get Started</a>
+        </div>
+        <div class="toggle-menu">☰</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JS for Menu Toggle (Mobile and Desktop) -->
+<script>
+  const toggleMenu = document.querySelector(".toggle-menu");
+  const navLinks = document.querySelector(".nav-links");
+
+  toggleMenu.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>
